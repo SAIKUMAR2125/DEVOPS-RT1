@@ -1,0 +1,21 @@
+name: Spring PetClinic CI
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v5
+
+      - name: Print Working Directory
+        run: pwd
+
+      - name: List Repository Files
+        run: ls -la
